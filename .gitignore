@@ -1,0 +1,12 @@
+dataset/
+outputs/
+predictions.csv
+*.h5
+*.keras
+*.pkl
+*.dcm
+*.dicom
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
